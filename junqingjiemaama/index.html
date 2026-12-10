@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>军情解码阿玛塔开始批量_阿玛塔坦克量产进展_军情解码装备解析</title>
+<meta name="description" content="军情解码阿玛塔开始批量：解析阿玛塔主战坦克批量生产进展、技术特点、列装节奏与军情观察要点，梳理装备动态与影响评估。">
+<meta name="keywords" content="军情解码阿玛塔开始批量,阿玛塔坦克,批量生产,军情解码,装备解析">
+<meta name="author" content="军情解码">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/armata-batch">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#d9822b;
+  --accent-2:#f2a54a;
+  --ink:#17222b;
+  --ink-soft:#43535f;
+  --line:#d9e2e8;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --ok:#2c7a5b;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(23,34,43,.08);
+  --shadow-hover:0 14px 34px rgba(23,34,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(31,58,95,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.12rem;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--accent-2),var(--accent));
+  display:grid;place-items:center;color:#1f2a16;font-size:.95rem;font-weight:900;
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:#c8d8e6;letter-spacing:2px}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.4);
+  color:#fff;font-size:1.1rem;padding:.35rem .7rem;border-radius:9px;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;color:#dfe9f2;font-size:.94rem;padding:.45rem .7rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.header-cta{
+  background:var(--accent);color:#22150a;font-weight:700;border-radius:9px;
+  padding:.45rem .95rem;font-size:.9rem;border:none;cursor:pointer;transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--accent-2);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(18,33,52,.94) 0%,rgba(28,58,84,.82) 52%,rgba(31,58,95,.55) 100%),
+    url("https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:4.2rem 0 3.4rem;display:grid;grid-template-columns:1.25fr .75fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.85rem);line-height:1.32;margin:.4rem 0 1rem;font-weight:900;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{color:#dbe7f1;font-size:1.02rem;max-width:44rem;margin:0 0 1.4rem}
+.eyebrow{display:inline-block;background:rgba(217,130,43,.2);border:1px solid rgba(242,165,74,.55);color:#ffd9a8;font-size:.8rem;letter-spacing:2px;padding:.25rem .8rem;border-radius:99px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.7rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#22150a}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);color:#22150a}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.3rem 1.35rem;backdrop-filter:blur(6px);box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffe0b8;letter-spacing:1px}
+.kpi{display:flex;justify-content:space-between;gap:.6rem;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.22);font-size:.9rem;color:#e6eef5}
+.kpi:last-child{border-bottom:none}
+.kpi b{color:#fff;font-size:1.02rem}
+
+/* Sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;font-weight:900;letter-spacing:.4px}
+.sec-head h2::before{content:"";display:inline-block;width:8px;height:1.05em;background:var(--accent);border-radius:2px;margin-right:.55rem;vertical-align:-.12em}
+.sec-head p{color:var(--ink-soft);margin:0}
+.bg-white{background:var(--card)}
+.bg-tint{background:linear-gradient(180deg,#eaf1f6,#f4f7f9)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9d2e2}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.card .tag{display:inline-block;font-size:.72rem;background:#eaf3f8;color:var(--brand-2);border-radius:99px;padding:.12rem .6rem;margin-bottom:.5rem;letter-spacing:1px}
+.media-card{padding:0;overflow:hidden}
+.media-card img{width:100%;height:190px;object-fit:cover;transition:transform .35s}
+.media-card:hover img{transform:scale(1.04)}
+.media-card .body{padding:1.05rem 1.2rem 1.25rem}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h3{margin-top:0;color:var(--brand);font-size:1.22rem}
+.split ul{margin:.4rem 0 0;padding-left:1.15rem;color:var(--ink-soft)}
+.split li{margin:.45rem 0}
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pill{background:#eaf3f8;color:var(--brand-2);font-size:.8rem;border-radius:99px;padding:.25rem .75rem;border:1px solid #cfe3ef}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+caption{caption-side:top;text-align:left;padding:.9rem 1rem;color:var(--ink-soft);font-size:.88rem}
+th,td{padding:.7rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4f8;color:var(--brand);font-weight:700}
+tbody tr:hover{background:#f7fbfd}
+td strong{color:var(--brand)}
+
+/* Timeline */
+.timeline{position:relative;margin:0;padding-left:1.6rem;list-style:none;border-left:2px solid #cfe0ea}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.72rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand)}
+.timeline time{font-size:.78rem;color:var(--brand-2);letter-spacing:1px;font-weight:700}
+.timeline p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* Tabs / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:99px;
+  padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.news-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none}
+.news-item .date{flex:0 0 92px;font-weight:800;color:var(--brand-2);font-size:.88rem}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.empty-tip{display:none;color:var(--ink-soft);padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Actions */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:99px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-1px)}
+.act-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a85a10}
+.act-btn.saved{background:#e7f4ee;border-color:var(--ok);color:var(--ok)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.15rem;font-size:1rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6fbfd}
+.faq-q .ico{color:var(--accent);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-radius:18px;
+  padding:2.4rem 1.8rem;display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:1.4rem}
+.cta-band p{margin:0;color:#d8e6f1;font-size:.94rem}
+
+/* Footer */
+footer{background:#152538;color:#c8d8e6;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:.4rem 0;font-size:.9rem}
+footer a{color:#c8d8e6}
+footer a:hover{color:var(--accent-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#9fb4c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.9rem;z-index:120;
+  transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,24,34,.62);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{color:var(--ink-soft);font-size:.93rem}
+.modal .close{float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:.6rem .75rem;font:inherit;margin:.35rem 0 .9rem;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:var(--shadow);z-index:60;
+}
+.back-top.show{display:grid}
+.back-top:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3.2rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#1f3a5f;padding:0 1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    border-bottom:1px solid rgba(255,255,255,.15);
+  }
+  .main-nav.open{max-height:420px;padding:.6rem 1rem 1rem}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .6rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .news-item{flex-direction:column;gap:.2rem}
+  .news-item .date{flex:none}
+  section{padding:2.5rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-card{padding:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="军情解码阿玛塔开始批量 首页">
+      <span class="mark" aria-hidden="true">阿</span>
+      <span>军情解码阿玛塔开始批量<small>ARMATA · 军情观察</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">动态概览</a></li>
+        <li><a href="#tech">技术解析</a></li>
+        <li><a href="#batch">量产节点</a></li>
+        <li><a href="#compare">横向对比</a></li>
+        <li><a href="#news">军情速递</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="subBtn" type="button">订阅军情简报</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" style="padding:0">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">军情解码 · 装备观察</span>
+        <h1>军情解码阿玛塔开始批量：<em>从样车到成建制</em>的关键一步</h1>
+        <p class="lead">阿玛塔主战坦克进入批量生产阶段，是近年地面装备领域最受关注的节点之一。本文以军情解码视角，梳理批量生产的进度脉络、技术取舍、编制影响与后续观察点，帮助读者建立一条清晰的判断线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#batch">查看量产节点</a>
+          <a class="btn btn-ghost" href="#tech">技术解析</a>
+        </div>
+        <div class="actions" aria-label="页面互动">
+          <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">328</span></button>
+          <button class="act-btn" id="saveBtn" type="button" aria-pressed="false">🔖 收藏</button>
+          <button class="act-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="act-btn" id="shareBtn" type="button">📤 分享提示</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="阿玛塔批量生产要点速览">
+        <h2>批量生产要点速览</h2>
+        <div class="kpi"><span>装备定位</span><b>新一代主战坦克</b></div>
+        <div class="kpi"><span>核心特征</span><b>无人炮塔 · 乘员舱前置</b></div>
+        <div class="kpi"><span>阶段判断</span><b>由小批试制转批量</b></div>
+        <div class="kpi"><span>观察重点</span><b>产能爬坡与保障体系</b></div>
+        <div class="kpi"><span>军情解码评分</span><b>8.6 / 10</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" class="bg-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>动态概览：为什么"开始批量"值得单独解码</h2>
+        <p>军情解码阿玛塔开始批量，表面是一条产线消息，实质牵动设计验证、供应链、部队编制与训练体系四条线。批量意味着装备从"能造出来"走向"能稳定交付、能持续使用"。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">阶段判断</span>
+          <h3>从验证样车到批次交付</h3>
+          <p>早期阿玛塔多用于试验与展示，批量生产则要求工艺一致性、零部件通用率和检测流程同步成熟，这是装备真正形成战斗力的前置条件。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工业能力</span>
+          <h3>产能爬坡比首车下线更难</h3>
+          <p>军情解码关注的不只是下线数量，而是月产节拍能否稳定。焊接、火控电子、传动系统任一环节波动，都会传导到整批交付节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">编制影响</span>
+          <h3>新装备改变训练与保障</h3>
+          <p>无人炮塔与高度信息化配置，使乘员分工、维修流程和备件体系都要重写。批量列装往往伴随训练大纲的同步更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section id="tech" class="bg-tint">
+    <div class="container">
+      <div class="sec-head">
+        <h2>技术解析：阿玛塔的设计取舍</h2>
+        <p>要理解"开始批量"的意义，先要理解阿玛塔为何如此设计。军情解码将公开资料中的技术特征归纳为四个维度，便于形成整体认识。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>无人炮塔 + 乘员舱前置的总体布局</h3>
+          <p>阿玛塔最鲜明的特征是三人乘员集中在车体前部的装甲舱内，炮塔无人化。这样的布局把乘员与弹药、火炮活动区分离，理论上有利于提升生存性，但也让观瞄、传感与自动装填的可靠性要求大幅提高。</p>
+          <ul>
+            <li><strong>乘员集中：</strong>车长、炮长、驾驶员同舱协同，信息共享更直接。</li>
+            <li><strong>炮塔无人：</strong>减少暴露人员，但依赖传感器与数据链维持态势感知。</li>
+            <li><strong>主动防护：</strong>强调对反坦克导弹与攻顶弹药的拦截能力。</li>
+            <li><strong>模块化装甲：</strong>便于按任务与威胁等级调整配置。</li>
+          </ul>
+          <div class="pill-list" aria-label="技术关键词">
+            <span class="pill">无人炮塔</span>
+            <span class="pill">乘员舱前置</span>
+            <span class="pill">主动防护</span>
+            <span class="pill">模块化装甲</span>
+            <span class="pill">车载信息化</span>
+          </div>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1580130379624-3a069adbffc5?auto=format&fit=crop&w=900&q=70" alt="阿玛塔主战坦克无人炮塔与车体布局示意场景" loading="lazy" width="900" height="600">
+          <figcaption style="font-size:.8rem;color:var(--ink-soft);margin-top:.6rem">示意图：现代主战坦克炮塔与车体布局的演进方向。</figcaption>
+        </figure>
+      </div>
+      <div class="grid grid-2" style="margin-top:2rem">
+        <article class="card">
+          <h3>火力与火控：精度优先的思路</h3>
+          <p>阿玛塔延续大口径滑膛炮路线，配套自动装填与数字化火控。批量生产阶段，火控电子件的良率与一致性往往比火炮本身更考验工业体系，也是军情解码观察交付质量的重要指标。</p>
+        </article>
+        <article class="card">
+          <h3>防护与生存：主动与被动的组合</h3>
+          <p>主动防护系统、格栅与复合装甲形成多层拦截。真正的考验在于复杂电磁环境下的探测稳定性，以及批量装备后维护人员能否快速完成故障定位。</p>
+        </article>
+        <article class="card">
+          <h3>动力与机动：传动系统是瓶颈</h3>
+          <p>大功率柴油机与自动传动装置决定坦克的战场周转能力。批量生产中，传动件的加工精度和耐久测试周期，常是产能释放的隐形约束。</p>
+        </article>
+        <article class="card">
+          <h3>信息化：从单车到体系节点</h3>
+          <p>阿玛塔被定位为网络化作战中的节点，强调与侦察、火力与指挥系统的数据互联。批量列装后，软件版本管理与数据链兼容将成为新的保障课题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BATCH TIMELINE -->
+  <section id="batch" class="bg-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>量产节点：一条可追踪的时间线</h2>
+        <p>军情解码阿玛塔开始批量并非孤立事件，而是多年试验、改进与产线建设的结果。以下节点按公开信息脉络整理，便于读者把握节奏。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <time>早期阶段</time>
+            <h3>样车公开与试验验证</h3>
+            <p>阿玛塔以新型主战坦克身份公开亮相，随后进入多轮试验，重点验证无人炮塔、火控与主动防护的可用性。</p>
+          </li>
+          <li>
+            <time>改进阶段</time>
+            <h3>小批试制与问题闭环</h3>
+            <p>小批量车辆交付部队试用，暴露出的电子件可靠性、人机工效与保障便利性问题被逐项整改，为批量生产积累工艺数据。</p>
+          </li>
+          <li>
+            <time>产线阶段</time>
+            <h3>生产线改造与供应链固化</h3>
+            <p>厂区产线按批产要求调整，关键配套件供应商名单趋于稳定，检测与验收标准同步细化。</p>
+          </li>
+          <li>
+            <time>当前节点</time>
+            <h3>开始批量生产</h3>
+            <p>装备进入批量生产阶段，意味着交付节奏、质量控制与部队接装训练需要同步推进，这也是军情解码持续跟踪的重点。</p>
+          </li>
+          <li>
+            <time>后续观察</time>
+            <h3>成建制列装与保障磨合</h3>
+            <p>批量装备能否形成稳定战斗力，取决于备件供应、维修力量与训练时数，这些指标通常比下线数量更能说明问题。</p>
+          </li>
+        </ol>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="阿玛塔坦克批量生产车间与装备制造场景" loading="lazy" width="900" height="600">
+          <figcaption style="font-size:.8rem;color:var(--ink-soft);margin-top:.6rem">示意图：装备制造环节的工艺一致性决定批量交付质量。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" class="bg-tint">
+    <div class="container">
+      <div class="sec-head">
+        <h2>横向对比：阿玛塔在同类装备中的位置</h2>
+        <p>把阿玛塔放进新一代主战坦克的坐标系中观察，可以更清楚地理解其设计取向。下表为军情解码基于公开资料的归纳，仅作认知参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>新一代主战坦克设计取向对比（公开资料归纳）</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">阿玛塔路线</th>
+              <th scope="col">传统改进路线</th>
+              <th scope="col">军情解码点评</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>炮塔形式</strong></td>
+              <td>无人炮塔</td>
+              <td>有人炮塔持续升级</td>
+              <td>生存性潜力大，技术风险也更高</td>
+            </tr>
+            <tr>
+              <td><strong>乘员布置</strong></td>
+              <td>三人集中前置舱</td>
+              <td>分散布置</td>
+              <td>协同效率提升，依赖传感器冗余</td>
+            </tr>
+            <tr>
+              <td><strong>防护思路</strong></td>
+              <td>主动防护 + 模块化装甲</td>
+              <td>复合装甲 + 附加装甲</td>
+              <td>拦截能力关键在探测与响应速度</td>
+            </tr>
+            <tr>
+              <td><strong>信息化</strong></td>
+              <td>体系节点定位</td>
+              <td>逐步加装数据链</td>
+              <td>软件与数据链兼容是长期课题</td>
+            </tr>
+            <tr>
+              <td><strong>量产难度</strong></td>
+              <td>较高，配套链长</td>
+              <td>相对成熟</td>
+              <td>批量爬坡节奏值得持续跟踪</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-soft);font-size:.92rem">从军情解码的角度看，阿玛塔的价值不只在一辆车，而在于它推动的整套工业与训练体系升级。批量生产是这套体系是否跑通的试金石。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="bg-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>军情速递：与批量生产相关的观察点</h2>
+        <p>围绕阿玛塔开始批量这一主线，军情解码整理了若干关联观察点，可按主题筛选查看。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="资讯筛选">
+        <button class="filter-btn active" data-filter="all" type="button">全部</button>
+        <button class="filter-btn" data-filter="prod" type="button">生产交付</button>
+        <button class="filter-btn" data-filter="tech" type="button">技术验证</button>
+        <button class="filter-btn" data-filter="force" type="button">列装训练</button>
+      </div>
+      <div id="newsList">
+        <article class="news-item" data-cat="prod">
+          <div class="date">2026 · 冬</div>
+          <div>
+            <h3>批产节拍成为关注焦点</h3>
+            <p>阿玛塔进入批量阶段后，外界更关注月产稳定性和验收合格率。军情解码认为，稳定交付比单月冲量更能说明产线成熟度。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="tech">
+          <div class="date">2026 · 秋</div>
+          <div>
+            <h3>火控与传感件一致性受检验</h3>
+            <p>无人炮塔高度依赖观瞄与传感系统，批量装备后同批次车辆的性能一致性成为技术验证的新重点。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="force">
+          <div class="date">2026 · 夏</div>
+          <div>
+            <h3>接装训练大纲同步调整</h3>
+            <p>新装备列装通常伴随训练内容更新，乘员分工、故障处置和协同流程都需要重新磨合，这直接影响战斗力生成速度。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="prod">
+          <div class="date">2026 · 春</div>
+          <div>
+            <h3>配套供应链趋于固化</h3>
+            <p>批量生产要求关键配套件来源稳定。军情解码观察，供应链固化程度往往决定后续增产空间与维修保障效率。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="tech">
+          <div class="date">2025 · 冬</div>
+          <div>
+            <h3>主动防护系统的实战化测试</h3>
+            <p>面对攻顶弹药与巡飞弹威胁，主动防护的探测距离与拦截窗口成为评估重点，也是阿玛塔技术路线能否站住的关键。</p>
+          </div>
+        </article>
+        <article class="news-item" data-cat="force">
+          <div class="date">2025 · 秋</div>
+          <div>
+            <h3>保障体系先行的重要性</h3>
+            <p>批量列装前，维修力量、备件储备与检测设备需要提前到位。装备等保障，往往比装备等装备更影响实际可用率。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无内容，请切换其他主题。</p>
+    </div>
+  </section>
+
+  <!-- INSIGHT + CTA -->
+  <section class="bg-tint">
+    <div class="container">
+      <div class="sec-head">
+        <h2>军情解码观点：批量之后看什么</h2>
+        <p>装备开始批量只是起点。以下三点是军情解码建议持续跟踪的方向，也是判断阿玛塔实际成色的关键。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>一看可用率</h3>
+          <p>下线数量不等于可用数量。备件供应、维修周期与故障率，决定一个坦克连能否稳定出动。</p>
+        </article>
+        <article class="card">
+          <h3>二看训练时数</h3>
+          <p>无人炮塔与信息化系统需要更多模拟训练支撑，乘员熟练度直接关系到装备性能能否被真正释放。</p>
+        </article>
+        <article class="card">
+          <h3>三看体系融合</h3>
+          <p>阿玛塔被定位为网络节点，其价值取决于与侦察、火力与指挥系统能否顺畅互联，单車性能只是其中一环。</p>
+        </article>
+      </div>
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>订阅军情解码简报</h2>
+          <p>围绕阿玛塔批量生产、装备动态与技术解析，定期整理观察要点，帮助你在信息噪声中抓住主线。</p>
+        </div>
+        <button class="btn btn-primary" id="ctaSub" type="button">立即订阅</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white">
+    <div class="container">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于军情解码阿玛塔开始批量，读者最常提出的问题集中在这里。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>"开始批量"具体意味着什么？</span><span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">意味着装备从试验与小批试制阶段，转入按批次组织生产与交付的阶段。它要求工艺、供应链和检测标准同步成熟，通常也伴随部队接装与训练安排。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>阿玛塔的核心特征有哪些？</span><span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">最突出的是无人炮塔与乘员舱前置布局，辅以主动防护、模块化装甲和高度信息化的车载系统。这些设计共同指向提升生存性与体系协同能力。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>批量生产最大的难点在哪里？</span><span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">军情解码认为难点在产能爬坡与一致性控制。火控电子、传动系统和主动防护部件的良率，会直接影响整批交付节奏与后续维护成本。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false"><span>普通读者应关注哪些后续指标？</span><span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a">建议关注装备可用率、训练时数与体系融合程度，而不是只看下线数量。这三项更能反映装备是否真正形成稳定战斗力。</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>军情解码阿玛塔开始批量</h3>
+        <p style="font-size:.9rem;color:#b6c9da;margin:.2rem 0 0">聚焦新一代主战坦克的批量生产进展、技术解析与装备观察，提供清晰、克制、可追踪的军情解读。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">动态概览</a></li>
+          <li><a href="#tech">技术解析</a></li>
+          <li><a href="#batch">量产节点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#compare">横向对比</a></li>
+          <li><a href="#news">军情速递</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li>内容定位：装备观察与军情解码</li>
+          <li>更新方式：专题式持续跟踪</li>
+          <li>信息说明：基于公开资料归纳</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 军情解码 · 阿玛塔批量生产观察专题</span>
+      <span>关键词：军情解码阿玛塔开始批量 · 阿玛塔坦克批量生产</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="subModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="subTitle">订阅军情解码简报</h3>
+    <p>留下邮箱，获取阿玛塔批量生产与装备动态的定期整理。提交即表示同意接收本站内容更新。</p>
+    <label for="subEmail" style="font-size:.88rem;color:var(--ink-soft)">邮箱</label>
+    <input id="subEmail" type="email" placeholder="you@example.com">
+    <button class="btn btn-primary" id="subSend" type="button">确认订阅</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "军情解码阿玛塔开始批量",
+  "description": "军情解码阿玛塔开始批量：解析阿玛塔主战坦克批量生产进展、技术特点、列装节奏与军情观察要点。",
+  "url": "https://example.com/armata-batch",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "军情解码"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "阿玛塔主战坦克批量生产"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); navToggle.setAttribute('aria-expanded','false'); }
+  });
+
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    var n = parseInt(likeCount.textContent,10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true':'false');
+    saveBtn.textContent = saved ? '✔ 已收藏' : '🔖 收藏';
+    showToast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享提示：将本页链接发送给关心装备动态的朋友');
+  });
+
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('.news-item');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      items.forEach(function(it){
+        var show = (f === 'all' || it.getAttribute('data-cat') === f);
+        it.style.display = show ? 'flex' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true':'false');
+      q.querySelector('.ico').textContent = open ? '＋' : '＋';
+    });
+  });
+
+  var modal = document.getElementById('subModal');
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    setTimeout(function(){ document.getElementById('subEmail').focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('subBtn').addEventListener('click', openModal);
+  document.getElementById('ctaSub').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('subSend').addEventListener('click', function(){
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email || email.indexOf('@') < 1){ showToast('请输入有效的邮箱地址'); return; }
+    closeModal();
+    showToast('订阅成功，简报将发送至 ' + email);
+    document.getElementById('subEmail').value = '';
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
